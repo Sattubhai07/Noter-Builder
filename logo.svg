@@ -1,0 +1,30 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Slightly smaller circle so it doesn't touch the edges -->
+    <clipPath id="clipCircle" clipPathUnits="userSpaceOnUse">
+      <circle cx="256" cy="256" r="252"/>
+    </clipPath>
+  </defs>
+
+  <!-- Color bands clipped inside circle -->
+  <g clip-path="url(#clipCircle)" transform="rotate(-20 256 256)">
+    <rect x="-200" y="-200" width="320" height="900" fill="#00D2FF"/>
+    <rect x="90"   y="-200" width="320" height="900" fill="#FF2E93"/>
+    <rect x="380"  y="-200" width="420" height="900" fill="#FFD000"/>
+  </g>
+
+  <!-- Optional clean border (helps favicon edge look crisp) -->
+  <circle cx="256" cy="256" r="252" fill="none" stroke="#0B1220" stroke-opacity="0.18" stroke-width="10"/>
+
+  <!-- Text adjusted to stay inside the circle -->
+  <text x="256" y="282"
+        font-family="Arial, Helvetica, sans-serif"
+        font-weight="800"
+        font-size="210"
+        fill="#111827"
+        stroke="#FFFFFF"
+        stroke-width="12"
+        paint-order="stroke fill"
+        text-anchor="middle"
+        dominant-baseline="middle">APJ</text>
+</svg>

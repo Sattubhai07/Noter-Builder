@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <link rel="icon" href="folded-ribbon.png" type="image/jpg">
+  <link rel="stylesheet" href="style.css">
+  <title>Notes Builder Project</title>
+
+</head>
+
+<body>
+  <div class="container">
+    <div id="div1">
+      <div id="customization">
+        <h1 class="h1" id="modify1">Main Heading Of Your Subject</h1>
+        <h2 class="h2" id="modify2">Sub Heading Of Your Subject<span id="sp1">Optional</span></h2>
+        <h1 class="h4" id="modify3">Paragraph For Your Subject</h1>
+      </div>
+      <em id="d1"></em>
+
+      <div id="div4">
+        <button id="b1">
+          <h4>Start Recording(Main Heading)</h4>
+        </button>
+        <button id="b3">
+          <h4>Start Recording(Sub Heading)</h4>
+        </button>
+        <button id="b4">
+          <h4>Start Recording(Paragraph)</h4>
+        </button>
+      </div>
+
+      <button id="b6">Clear Text-Area</button>
+      <button id="b7">Read Notes</button>
+      <textarea id="para2" placeholder="Your Input"></textarea>
+    </div>
+    <button id="b2">Transfer To Your Notes</button>
+    <div id="div5">
+      <button id="undoBtn">Undo</button>
+      <button id="redoBtn">Redo</button>
+    </div>
+    <hr />
+    <h1 class="h3">Notes For Your Subjects</h1>
+    <br />
+
+    <div id="div2">
+
+      <span id="span">Subject Input :</span>
+      <input type="text" id="myinput" onkeyup="transfer()" placeholder="Enter Subject Name ">
+
+      <div id="div3">
+        <h1 id="box">Content Of Your Notes</h1>
+        <h1 id="heading1">Subject Name:</h1>
+        <button id="b5"><i class="fa fa-download"></i></button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
